@@ -1,0 +1,21 @@
+import random
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+
+print(numbers)
+
+maximum_number = max(numbers)
+minimum_number = min(numbers)
+
+print(f"Maximum number: {maximum_number}")
+print(f"Minimum number: {minimum_number}")
+
+average = sum(numbers) / len(numbers)
+print(f"Average: {average}")
+
+index_of_five = numbers.index(5)
+print(f"Index of number 5: {index_of_five}")
+
+numbers.sort()
+print(f"Sorted numbers: {numbers}")
